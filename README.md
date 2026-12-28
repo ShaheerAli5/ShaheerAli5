@@ -1,168 +1,186 @@
+
 <div align="center">
 
-I'm Muhammad Shaheer Ali
+# Muhammad Shaheer Ali
 
-###   Mobile Application Developer
+### Mobile Application Developer | Software Engineer
 
-Building high-performance, scalable, and modern cross-platform mobile applications using Flutter.
+Building scalable, high-performance cross-platform applications with Flutter, modern software architecture, and seamless backend integrations.
 
-<p>
-  <a href="mailto:shaheeralidev22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<a href="https://shaheer-portfolio-psi.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0D9488?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/muhammad-shaheer-ali-61aa6535b">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:shaheeralidev22@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-  <a href="https://www.linkedin.com/in/muhammad-shaheer-ali-61aa6535b">
-    <img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Shaheer%20Ali-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
+<br/>
 
-  <img src="https://komarev.com/ghpvc/?username=shaheerali5&style=for-the-badge&color=blue" />
-
-</p>
+<img src="https://komarev.com/ghpvc/?username=ShaheerAli5&style=for-the-badge&color=0D9488&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-#  About Me
+## About Me
 
- **Mobile Application Developer** at **Aptech Media, Peshawar**
+I am a Mobile Application Developer with nearly 3 years of hands-on development experience across professional and project work, specializing in Flutter, cross-platform mobile development, backend integration, and scalable application architecture.
 
- Passionate about building beautiful, scalable, and user-friendly mobile applications.
-
- Experienced in Flutter development with backend integration, Firebase, REST APIs, and AI-powered applications.
-
- Currently learning
-
-- AI Integration in Flutter
-- Clean Architecture
-- Performance Optimization
+- Currently working at **Aptech Media, Peshawar, Pakistan**.
+- Experienced in Android and iOS application development.
+- Leading projects and managing end-to-end software delivery.
+- Skilled in REST APIs, Firebase, BLoC, and Clean Architecture.
+- Experienced in payment integrations, real-time communication, and enterprise applications.
+- Passionate about AI integration, performance optimization, and modern software engineering.
 
 ---
 
-#  Tech Stack
+## Professional Experience
 
-<p align="center">
+### Mobile Application Developer — Aptech Media
+**April 2026 – Present**
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,kotlin,androidstudio,python,git,github,vscode,postman,html,css"/>
-
-</p>
-
----
-
-#  Core Skills
-
-- Flutter Development
-- Dart Programming
-- Firebase Authentication
-- Cloud Firestore
-- Firebase Storage
-- Firebase Cloud Messaging (FCM)
-- REST API Integration
-- AI Integration
-- State Management (Provider, GetX)
-- Responsive UI Design
-- Material Design
-- Android Development
-- Git & GitHub
+- Lead end-to-end mobile application projects, from requirements gathering and planning to development, testing, and delivery.
+- Manage project timelines, task allocation, milestones, and team coordination.
+- Develop and maintain scalable cross-platform mobile applications using Flutter and Dart.
+- Implement Clean Architecture, responsive interfaces, and state management solutions.
+- Integrate REST APIs, Firebase, payment gateways, and third-party services.
+- Collaborate with backend developers, designers, and stakeholders to deliver reliable software solutions.
+- Troubleshoot technical issues and improve application performance.
 
 ---
 
-#  Professional Experience
+## Technical Stack
 
-###  Mobile Application Developer
+<div align="center">
 
-**Aptech Media, Peshawar**
+### Mobile Development
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,androidstudio"/>
 
-Developing modern Flutter applications for clients with clean architecture, responsive UI, backend integration, and real-time features.
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=firebase,nodejs,mysql,sqlite"/>
 
-Worked on:
+### Development Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma"/>
 
-- WhatsApp Marketing Platform
-- CRM Applications
-- AI Integrated Apps
-- Firebase Applications
-- API Based Applications
-- Business Management Apps
+### Additional Technologies
+<img src="https://skillicons.dev/icons?i=python,html,css"/>
 
----
-
-
-
-
-#  Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shaheerali5&theme=tokyo-night&hide_border=true"/>
-
-</p>
+</div>
 
 ---
 
-#  Tools & Technologies
+## Core Competencies
 
-| Category | Technologies |
-|----------|--------------|
-| Mobile | Flutter, Android |
-| Languages | Dart, Kotlin, Java, Python |
-| Backend | Firebase, REST APIs |
-| Database | Firestore, SQLite |
-| Version Control | Git, GitHub |
-| IDE | VS Code, Android Studio |
-| API Testing | Postman |
-
----
-
-# What I Build
-
- Mobile Applications
-
- AI Powered Apps
-
- WhatsApp Marketing Applications
-
- E-Commerce Apps
-
- CRM Systems
-
- Firebase Applications
-
- REST API Integrated Apps
-
- Business Applications
+| Category | Skills & Technologies |
+|----------|----------------------|
+| Mobile Development | Flutter, Dart, Android, iOS |
+| State Management | BLoC, Provider, GetX |
+| Architecture | Clean Architecture, Offline-First Development |
+| Backend Integration | REST APIs, Dio, JSON-RPC, Node.js, Odoo ERP |
+| Firebase | Authentication, Firestore, Storage, Realtime Database, FCM |
+| Databases | Hive, SQLite, MySQL |
+| Real-Time Services | Socket.IO, Firebase Realtime Database |
+| Third-Party Integrations | Google Maps, Payment Gateways, NFC, QR Codes |
+| UI/UX Development | Responsive UI, Material Design, Figma |
+| Project Management | Project Planning, Task Allocation, Team Coordination, Progress Tracking |
+| Development Tools | Git, GitHub, VS Code, Android Studio, Postman |
 
 ---
 
-#  Connect With Me
+## Featured Projects
 
-<p align="center">
+### Mr. Valet
+Enterprise valet parking management application for Al Sharqi Company in Qatar, featuring role-based workflows, vehicle management, payment integration, NFC, QR scanning, and real-time communication.
 
-<a href="mailto:shaheeralidev22@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
+**Technologies:** Flutter, BLoC, Clean Architecture, Dio, Socket.IO, Firebase
 
-<a href="https://www.linkedin.com/in/muhammad-shaheer-ali-61aa6535b">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
+### VERA — Social Moments Application
+Social networking application featuring authentication, multimedia sharing, real-time chat, invitations, notifications, and location-based content unlocking.
 
-<a href="https://github.com/shaheerali5">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
+**Technologies:** Flutter, Dart, Firebase, REST APIs, FCM
 
-</p>
+### Self Service App — Al Sharqi Holding
+Employee self-service application integrated with Odoo ERP for employee services, attendance-related functionality, and push notifications.
+
+**Technologies:** Flutter, Odoo 14, JSON-RPC, Dio, FCM
+
+### Priceam — E-Commerce & Deals Marketplace
+Mobile marketplace for product discovery, purchasing, promotional deals, and price negotiation.
+
+**Technologies:** Flutter, Dart, REST APIs
+
+### Learning Management System
+Offline-first educational application featuring local data persistence and responsive mobile interfaces.
+
+**Technologies:** Flutter, Dart, Hive
+
+[View Repository](https://github.com/ShaheerAli5/lms_app)
+
+---
+
+## Areas of Expertise
+
+- Enterprise Mobile Applications
+- AI-Powered Applications
+- E-Commerce and Marketplace Solutions
+- CRM and Business Management Systems
+- Real-Time Communication Applications
+- WhatsApp Marketing Platforms
+- ERP-Integrated Applications
+- Firebase and REST API-Based Solutions
+
+---
+
+## Education
+
+**BS Software Engineering**  
+Abasyn University, Peshawar
+
+2023 – January 2027 (Expected)
+
+**Current CGPA:** 3.35 (through Semester 7)
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShaheerAli5&theme=tokyo-night&hide_border=true"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=ShaheerAli5&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaheerAli5&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
 
 ---
 
 <div align="center">
 
-##  Favorite Quote
+### Let's Connect
 
-*"First, solve the problem. Then, write the code."*
+<a href="mailto:shaheeralidev22@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" width="45"/>
+</a>
+<a href="https://www.linkedin.com/in/muhammad-shaheer-ali-61aa6535b">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+</a>
+<a href="https://github.com/ShaheerAli5">
+  <img src="https://skillicons.dev/icons?i=github" width="45"/>
+</a>
+<a href="https://shaheer-portfolio-psi.vercel.app/">
+  <img src="https://skillicons.dev/icons?i=vercel" width="45"/>
+</a>
 
 ---
 
-### ⭐ Thanks for visiting my profile!
+*"First, solve the problem. Then, write the code."*
 
-If you like my work, don't forget to ⭐ my repositories.
+**Thanks for visiting my profile!**
 
 </div>
