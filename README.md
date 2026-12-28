@@ -146,6 +146,21 @@ Explore more projects on my [Portfolio](https://shaheer-portfolio-psi.vercel.app
 
 ---
 
+## Public Code Samples
+
+| Repository | Focus |
+|---|---|
+| [Learnix](https://github.com/ShaheerAli5/learnix) | Study assistant with AI-oriented workflows, Riverpod and backend components |
+| [WebChamp](https://github.com/ShaheerAli5/webchamp_app) | Business messaging client and account/contact workflows |
+| [Mini LMS](https://github.com/ShaheerAli5/lms_app) | Offline learning management with Hive |
+| [3D Menu](https://github.com/ShaheerAli5/menu_qr_scan_app) | QR scanning, Firebase and 3D menu viewing |
+| [GeoPulse Analytics](https://github.com/ShaheerAli5/geopulse-analytics) | Earth science analytics and interactive web visualizations |
+| [Fintech UI](https://github.com/ShaheerAli5/Flutterfintech_ui) | Flutter dashboard and card-interface showcase |
+
+These repositories include prototypes and project implementations; individual READMEs explain their scope, setup and limitations.
+
+---
+
 ## Areas of Expertise
 
 - Cross-Platform Mobile Application Development
